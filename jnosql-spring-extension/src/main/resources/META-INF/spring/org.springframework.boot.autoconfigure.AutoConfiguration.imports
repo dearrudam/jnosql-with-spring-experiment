@@ -1,0 +1,3 @@
+org.springframework.boot.jnosql.autoconfigure.JNoSQLAutoConfiguration
+org.springframework.boot.jnosql.autoconfigure.databases.JNoSQLMongoDBAutoConfiguration
+org.springframework.boot.jnosql.autoconfigure.databases.JNoSQLCouchbaseAutoConfiguration
